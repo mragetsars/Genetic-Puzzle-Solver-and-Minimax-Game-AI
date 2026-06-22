@@ -50,7 +50,7 @@ The project is organized as follows:
 AI_CA2_Genetic_Minimax/
 ├── data/                         # Assignment image assets
 │   └── images/                   # Input JPG images for puzzle experiments
-├── description/                  # Original assignment specification
+├── docs/                         # Original assignment specification
 │   └── AI-F04-CA2.pdf            # Computer Assignment 2 PDF
 ├── notebooks/                    # Standardized Jupyter Notebook
 │   └── AI_CA2_810102576.ipynb    # Main implementation and analysis notebook
