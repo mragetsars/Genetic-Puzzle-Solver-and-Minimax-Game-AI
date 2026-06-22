@@ -1,0 +1,8 @@
+jupyter
+nbconvert
+numpy
+pandas
+matplotlib
+pillow
+tqdm
+pytest
